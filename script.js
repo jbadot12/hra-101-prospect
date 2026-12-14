@@ -20,7 +20,7 @@ const hraCatalog = [
   { category: "Internal Medicine", name: "Diabetes (Spanish)", url: "https://hra-demo.unlockhealthnow.com/v3/b07890bb-0daf-4793-9513-9fe6d9b5819b?fakedata=true&utm_source=google&utm_medium=paid-search&utm_campaign=hra-demo" },
   { category: "Internal Medicine", name: "Acid Reflux", url: "https://hra-demo.unlockhealthnow.com/v3/10f41014-b026-4fe0-a320-4f731e597be5?fakedata=true&utm_source=google&utm_medium=paid-search&utm_campaign=hra-demo" },
   { category: "Internal Medicine", name: "Bladder Control", url: "https://hra-demo.unlockhealthnow.com/v3/11e4b957-b5ed-4fe1-8bb6-2515e2011b75?fakedata=true&utm_source=google&utm_medium=paid-search&utm_campaign=hra-demo" },
-  { category: "Internal Medicine", name: "Menopause Continuum", url: "https://hra-demo.unlockhealthnow.com/v3/fb9683b4-1739-41e5-bbb3-a60cb791e32b?utm_source=demo&fakedata=true" },
+  { category: "Internal Medicine", name: "Menopause Continuum", url: "https://hra-demo.unlockhealthnow.com/v3/fb9683b4-1739-41e5-bbb3-a60cb791e32b?fakedata=true&utm_source=demo" },
   { category: "Weight Management", name: "Weight Loss", url: "https://hra-demo.unlockhealthnow.com/v3/d11badb6-967f-4c7e-925b-6b605a8a4cbb?fakedata=true&utm_source=google&utm_medium=paid-search&utm_campaign=hra-demo" },
   { category: "Weight Management", name: "Medical Weight Loss", url: "https://hra-demo.unlockhealthnow.com/v3/09ed1638-7ff9-4c7c-9759-381f67af2dfd?fakedata=true&utm_source=google&utm_medium=paid-search&utm_campaign=hra-demo" },
   { category: "Weight Management", name: "Healthy Weight", url: "https://hra-demo.unlockhealthnow.com/v3/cb14d8b4-71b9-4a7d-87e6-933933054585/?fakedata=true&utm_source=google&utm_medium=paid-search&utm_campaign=hra-demo" }
